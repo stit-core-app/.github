@@ -9,13 +9,14 @@
 > stit-core-app is one workspace for the maps of stit methods — Experience-Process Maps and Story
 > Implementation Mapping by Andrey Shapiro, Hypothesis Maps and Linked SWOT analysis by Alexander
 > Byndyu — with a method switcher. Maps are edited by hand and together with an agent in Claude Code
-> through a plain API. Built by stit on the stit-core templates. In design, no code yet; the docs
-> are in Russian.
+> through a plain API. Built by stit on the stit-core templates. The mockup is accepted, and the
+> Experience-Process Map is being implemented first; the docs are in Russian.
 
 ## Статус
 
-Проектирование. Сейчас — пилот общей оболочки с переключателем методов на Карте процесса-опыта, за
-ним переносим остальные методы. Дальше — общий макет, FSD-карта, домены и код. Кода ещё нет.
+Реализация. Макет кабинета — общая оболочка и Карта процесса-опыта — принят. Карту процесса-опыта
+доводят до полной реализации: в стратегии — FSD-карта, домены, сервисы и ИТ-периметр, в коде —
+кабинет, бэкенд и инфра. Остальные методы — после неё, по её образцу.
 
 ## Как устроено
 
@@ -37,7 +38,9 @@
 |---|---|
 | [harness](https://github.com/stit-core-app/harness) | корень проекта: карта проекта `CLAUDE.md` и общие настройки сессии |
 | [strategy](https://github.com/stit-core-app/strategy) | стратегия и проектирование: продукт, интерфейс, экраны, макет |
-| `infra`, `frontend`, `backend` | появятся с реализацией — по одному на всё приложение |
+| [frontend](https://github.com/stit-core-app/frontend) | кабинет: общая оболочка, холст Карты процесса-опыта, вход |
+| [backend](https://github.com/stit-core-app/backend) | бэкенд: проекты и карты, API для кабинета и агента |
+| [infra](https://github.com/stit-core-app/infra) | инфра: запуск в Docker и выкатка |
 
 Проект — одна папка: `harness` — её корень, остальные репозитории клонируют внутрь, а Claude Code
 запускают из корня.
